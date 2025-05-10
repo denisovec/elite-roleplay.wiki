@@ -17,8 +17,11 @@ Vstúp do sveta, kde hranice medzi realitou a hrou miznú. Elite Roleplay ti pon
 ⚖️ Spravodlivý a priateľský admin tím
 
 📌 Dôležité odkazy:
+
 🔗 Discord komunita: [sem vlož odkaz]
+
 🌐 Pravidlá, návody a registrácia: [sem vlož odkaz]
+
 🎮 IP adresa servera: [sem vlož IP]
 
 ✨ Pridaj sa k nám a staň sa súčasťou sveta, kde každý deň prináša nové príbehy.
