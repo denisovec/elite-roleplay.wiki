@@ -18,7 +18,7 @@ Vstúp do sveta, kde hranice medzi realitou a hrou miznú. Elite Roleplay ti pon
 
 📌 Dôležité odkazy:
 
-🔗 Discord komunita: [sem vlož odkaz]
+🔗 Discord komunita: [https://discord.gg/A2gfk7XC]
 
 🌐 Pravidlá, návody a registrácia: [sem vlož odkaz]
 
